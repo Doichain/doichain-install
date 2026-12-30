@@ -60,10 +60,10 @@ services:
         ipv4_address: 172.21.0.5
 
   doichain:
-   # Pulled from Docker Hub: built from the signed tag v31.1.6 (commit 373973af51),
+   # Pulled from Docker Hub: built from the signed tag v31.1.7 (commit a87c4070a9),
    # the release whose binaries run on the fleet. To build it yourself instead:
-   #   docker build --build-arg DOICHAIN_VER=v31.1.6 -t doichain/core:v31.1.6-1 ./doichain
-   image: "doichain/core:v31.1.6-1"
+   #   docker build --build-arg DOICHAIN_VER=v31.1.7 -t doichain/core:v31.1.7 ./doichain
+   image: "doichain/core:v31.1.7"
    container_name: doichain
    hostname: doichain
    # The node is useless to the network if it cannot be reached: without an

@@ -8,7 +8,16 @@ Goal: run the new Doichain Core **31.1** (nc31.1 / Bitcoin Core 31 base, with th
 DigiShield fast-DAA hard fork) together with p2pool and ElectrumX on a fresh
 host, instead of the legacy 0.20 images this repo shipped.
 
-## Status 2026-09-18: v31.1.6
+## Status 2026-12-30: v31.1.7, a security update
+
+- **Doichain Core v31.1.7 is released** (2026-12-30): signed tag on `doichain-core`,
+  a GitHub release with static Linux binaries, and `doichain/core:v31.1.7` on Docker
+  Hub. All earlier versions are affected, including v31.1.6, so please upgrade every
+  node. No consensus change, no reindex: pull the image and restart. Technical
+  details follow once most nodes have upgraded. The image carries the entrypoint fix
+  of #9, so it needs no `-1` revision, and `latest` points at it.
+
+### Status 2026-09-18: v31.1.6
 
 - **Doichain Core v31.1.6 is released** (2026-09-17): signed tag on
   `doichain-core`, a GitHub release with static Linux binaries, and
